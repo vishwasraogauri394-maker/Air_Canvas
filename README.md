@@ -22,4 +22,4 @@ through a webcam.
 1. Install Python.
 2. Install required libraries.
 3. Run air_canvas.py.
-4.
+
